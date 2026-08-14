@@ -1,0 +1,30 @@
+# Gradle / Android Studio
+.gradle/
+.idea/
+.kotlin/
+**/build/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material - never commit private keys or passwords
+*.jks
+*.keystore
+keystore.properties
+
+# Generated Android packages
+*.apk
+*.aab
+
+# Production catalog databases are distributed outside normal Git history.
+# catalog.db exceeds GitHub's normal single-file Git object limit.
+app/src/main/assets/catalog.db
+app/src/main/assets/book_text.db
+
+# OS/editor debris
+.DS_Store
+Thumbs.db
+*.swp
+*~

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+      Window-level theme only (Compose provides in-app colors/typography).
+
+      Key requirements:
+      - No platform ActionBar (Compose draws its own top bars).
+      - Transparent system bars so edge-to-edge backgrounds can show.
+      - Allow content in cutout areas for immersive Now Playing.
+    -->
+    <style name="Theme.LVArchivePlayer" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+        <!-- API 28+; safe to keep with compileSdk 36. -->
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+
+</resources>
