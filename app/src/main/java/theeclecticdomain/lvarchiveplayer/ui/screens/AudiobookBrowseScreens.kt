@@ -627,9 +627,9 @@ internal fun DonateScreen(
         val feedbackSubject = "LV Archive Player Feedback (v$versionName)"
         val feedbackBody =
             "Device: " + android.os.Build.MANUFACTURER + " " + android.os.Build.MODEL + "\n" +
-            "Android: " + android.os.Build.VERSION.RELEASE + " (SDK " + android.os.Build.VERSION.SDK_INT + ")\n" +
-            "App: " + pkgName + " v" + versionName + "\n\n" +
-            "What happened?\n"
+                    "Android: " + android.os.Build.VERSION.RELEASE + " (SDK " + android.os.Build.VERSION.SDK_INT + ")\n" +
+                    "App: " + pkgName + " v" + versionName + "\n\n" +
+                    "What happened?\n"
 
         fun openFeedback() {
             val feedbackLink = SupportConfig.FEEDBACK_LINK_URL.trim()
@@ -666,6 +666,12 @@ internal fun DonateScreen(
                 FilledTonalButton(onClick = { openFeedback() }, modifier = Modifier.fillMaxWidth()) { Text("Send feedback") }
                 SupportConfig.WEBSITE_URL.trim().takeIf { it.isNotBlank() }?.let { website ->
                     OutlinedButton(onClick = { openExternal(website) }, modifier = Modifier.fillMaxWidth()) { Text("Project website") }
+                }
+                OutlinedButton(
+                    onClick = { openExternal("https://theeclecticdomain.github.io/LVArchivePlayer/") },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text("Privacy Policy")
                 }
             }
         }

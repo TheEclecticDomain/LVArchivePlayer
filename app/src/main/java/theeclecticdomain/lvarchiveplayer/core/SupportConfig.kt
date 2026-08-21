@@ -11,6 +11,7 @@ object SupportConfig {
     const val FEEDBACK_EMAIL: String = ""
     const val FEEDBACK_LINK_URL: String = "https://github.com/TheEclecticDomain/LVArchivePlayer/issues?q=is%3Aissue+state%3Aopen"
     const val CASH_APP_CASHTAG: String = "\$TheEclecticDomain"
+    const val PRIVACY_POLICY_URL: String = "https://theeclecticdomain.github.io/LVArchivePlayer/"
 
     fun normalizedCashAppCashtag(): String? {
         val raw = CASH_APP_CASHTAG.trim()

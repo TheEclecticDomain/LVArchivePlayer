@@ -21,9 +21,9 @@ android {
     defaultConfig {
         applicationId = "theeclecticdomain.lvarchiveplayer"
         minSdk = 23
-        targetSdk = 35
-        versionCode = 1
-        versionName = "Alpha0.0.0"
+        targetSdk = 36
+        versionCode = 2
+        versionName = "Alpha0.0.1"
 
         // Wider install compatibility for older/lower-end devices.
         // Android 6.0+ still supports native multidex, and recent AndroidX dependencies
